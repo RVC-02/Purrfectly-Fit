@@ -1,478 +1,1378 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Purrfectly Fit | Unleash Your Inner Lion</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-    <nav>
-        <div class="nav-left">
-            <a href="#home" class="logo" onclick="scrollToTop()">Purrfectly Fit</a>
-            <div class="nav-links">
-                <a href="#home" data-page="home"><i class="fas fa-home"></i> HOME</a>
-                <a href="#dashboard" data-page="dashboard"><i class="fas fa-chart-line"></i> DASHBOARD</a>
-                <a href="#membership" data-page="membership"><i class="fas fa-id-card"></i> MEMBERSHIP</a>
-                <a href="#store" data-page="store"><i class="fas fa-shopping-bag"></i> STORE</a>
-                <a href="#community" data-page="community"><i class="fas fa-users"></i> COMMUNITY</a>
-            </div>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Purrfectly Fit | Unleash Your Inner Lion</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <nav>
+    <div class="nav-left">
+        <a href="#home" class="logo" onclick="scrollToTop()">
+            <img 
+                src="photos/logo.png" 
+                alt="Purrfectly Fit Logo" 
+                class="logo-img"
+            >
+            Purrfectly Fit
+        </a>
+        <div class="nav-links">
+            <a href="#home" data-page="home" class="nav-active">
+                <i class="fas fa-home"></i> HOME
+            </a>
+            <a href="#dashboard" data-page="dashboard" class="">
+                <i class="fas fa-chart-line"></i> DASHBOARD
+            </a>
+            <a href="#membership" data-page="membership">
+                <i class="fas fa-id-card"></i> MEMBERSHIP
+            </a>
+            <a href="#store" data-page="store" class="">
+                <i class="fas fa-shopping-bag"></i> STORE
+            </a>
+            <a href="#community" data-page="community" class="">
+                <i class="fas fa-users"></i> COMMUNITY
+            </a>
         </div>
-        
-        <div class="nav-right">
-            <button id="theme-toggle" class="theme-btn">
-                <i class="fas fa-moon"></i>
-            </button>
-            <button class="btn-nav" onclick="openModal('login-modal')">LOG IN</button>
-            <button class="btn-nav btn-highlight" onclick="openModal('signup-modal')">SIGN UP</button>
-        </div>
-    </nav>
-
-    <div id="home" class="page-section">
-        <header id="hero-background" class="hero">
-            <h1>Unleash Your Inner Lion | Train Purrfectly</h1>
-            <p>Where fitness meets feline power.</p>
-        </header>
-        
-        <section class="membership-preview">
-            <h2 class="section-title">Membership Tiers</h2>
-            <div class="plans-container">
-                
-                <div class="plan-card">
-                    <h3 class="plan-title">Quick Climb (Day Pass)</h3>
-                    <div class="plan-price">P150<small>/day</small></div>
-                    <p class="plan-desc">Day Pass/Week Pass. Single-day or single-week access to standard gym equipment. Perfect for visitors.</p>
-                    <div class="plan-actions">
-                        <a href="#membership" class="btn-link" onclick="handleLearnMore('quick-climb-detail')">Learn More</a>
-                        <a href="#membership" class="btn-solid">Join Now</a>
-                    </div>
-                </div>
-
-                <div class="plan-card">
-                    <h3 class="plan-title">Basic Kitty Plan</h3>
-                    <div class="plan-price">P399<small>/mo</small></div>
-                    <p class="plan-desc">1-month access to standard gym equipment. Perfect for beginners starting their prowl.</p>
-                    <div class="plan-actions">
-                         <a href="#membership" class="btn-link" onclick="handleLearnMore('basic-kitty-detail')">Learn More</a>
-                        <a href="#membership" class="btn-solid">Join Now</a>
-                    </div>
-                </div>
-
-                <div class="plan-card alpha-card">
-                    <h3 class="plan-title">Alpha Cat Premium</h3>
-                    <div class="plan-price">P699<small>/mo</small></div>
-                    <p class="plan-desc">Premium access. All equipment, Unlimited Group classes, and Sauna access.</p>
-                    <div class="plan-actions">
-                        <a href="#membership" class="btn-link" onclick="handleLearnMore('alpha-cat-detail')">Learn More</a>
-                        <a href="#membership" class="btn-solid">Join Now</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="app-section">
-            <div class="app-image">
-                <img src="https://i.ibb.co/qMdXZwDB/app-preview.png" alt="App Interface">
-            </div>
-            <div class="app-content">
-                <h2>Download the Purrfectly Fit App</h2>
-                <p>Book classes, track your fitness progress, view gym schedules across all campuses, and stay updated with exclusive events - all in one app.</p>
-                <div class="app-buttons">
-                    <a href="#" class="btn-solid"><i class="fab fa-apple"></i> iOS Download</a>
-                    <a href="#" class="btn-solid android-btn"><i class="fab fa-google-play"></i> Android Download</a>
-                </div>
-            </div>
-        </section>
     </div>
 
-    <div id="dashboard" class="page-section">
-        <section class="dashboard-section">
-            <h2 class="section-title">Personal Progress Portal</h2>
-            
-            <div class="goal-leaderboard-grid">
-                <div class="goal-setting-card">
-                    <h3>🎯 Current Workout Plan: Feline Shred (Phase 2)</h3>
-                    <p class="goal-text">Current Focus: **Upper Body Strength**</p>
-                    <div class="progress-bar-container">
-                        <div class="progress-bar" id="plan-progress" style="width: 75%;"></div>
+    <div class="nav-right">
+        <button id="theme-toggle" class="theme-btn">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="btn-nav" onclick="openModal('login-modal')">
+            LOG IN
+        </button>
+        <button
+            class="btn-nav btn-highlight"
+            onclick="openModal('signup-modal')"
+        >
+            SIGN UP
+        </button>
+    </div>
+</nav>
+
+        <div id="home" class="page-section">
+            <header id="hero-background" class="hero">
+                <h1>Unleash Your Inner Lion | Train Purrfectly</h1>
+                <p>Where fitness meets feline power.</p>
+            </header>
+
+            <section class="membership-preview">
+                <h2 class="section-title">Membership Tiers</h2>
+                <div class="plans-container">
+                    <div class="plan-card">
+                        <h3 class="plan-title">Quick Climb (Day Pass)</h3>
+                        <div class="plan-price">₱120<small>/week</small></div>
+                        <p class="plan-desc">
+                            Day Pass/Week Pass. Single-day or single-week access
+                            to standard gym equipment. Perfect for someone who's interested.
+                        </p>
+                        <div class="plan-actions">
+                            <a
+                                href="#membership"
+                                class="btn-link"
+                                onclick="handleLearnMore('quick-climb-detail')"
+                                >Learn More</a
+                            >
+                            <a href="#membership" class="btn-solid">Join Now</a>
+                        </div>
                     </div>
-                    <small>75% complete - 3/4 weeks done</small>
-                    <button class="btn-solid small-btn" style="background: var(--yellow-accent); color: #000; margin-top: 15px;">Change Plan</button>
+
+                    <div class="plan-card">
+                        <h3 class="plan-title">Basic Kitty Plan</h3>
+                        <div class="plan-price">₱399<small>/mo*</small></div>
+                        <p class="plan-desc">
+                            1-month access to standard gym equipment. Perfect
+                            for beginners starting their prowl.
+                        </p>
+                        <div class="plan-actions">
+                            <a
+                                href="#membership"
+                                class="btn-link"
+                                onclick="handleLearnMore('basic-kitty-detail')"
+                                >Learn More</a
+                            >
+                            <a href="#membership" class="btn-solid">Join Now</a>
+                        </div>
+                    </div>
+
+                    <div class="plan-card alpha-card">
+                        <h3 class="plan-title">Lynx Level Premium</h3>
+                        <div class="plan-price">₱699<small>/mo*</small></div>
+                        <p class="plan-desc">
+                            Premium access. All equipment, Unlimited Group
+                            classes, and Sauna access.
+                        </p>
+                        <div class="plan-actions">
+                            <a
+                                href="#membership"
+                                class="btn-link"
+                                onclick="handleLearnMore('alpha-cat-detail')"
+                                >Learn More</a
+                            >
+                            <a href="#membership" class="btn-solid">Join Now</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="app-section">
+                <div class="app-image">
+                    <img
+                        src="https://i.ibb.co/qMdXZwDB/app-preview.png"
+                        alt="App Interface"
+                    />
+                </div>
+                <div class="app-content">
+                    <h2>Download the Purrfectly Fit App</h2>
+                    <p>
+                        Book classes, track your fitness progress, view gym
+                        schedules across all campuses, and stay updated with
+                        exclusive events - all in one app.
+                    </p>
+                    <div class="app-buttons">
+                        <a href="#error-502" class="btn-solid"
+                            ><i class="fab fa-apple"></i> iOS Download</a
+                        >
+                        <a href="#error-502" class="btn-solid android-btn"
+                            ><i class="fab fa-google-play"></i> Android
+                            Download</a
+                        >
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="dashboard" class="page-section">
+            <section class="dashboard-section">
+                <h2 class="section-title">(Demo) Personal Progress Portal</h2>
+
+                <div class="goal-leaderboard-grid">
+                    <div class="goal-setting-card">
+                        <h3>🎯 Current Workout Plan: Feline Shred (Phase 2)</h3>
+                        <p class="goal-text">
+                            Current Focus: Upper Body Strength
+                        </p>
+                        <div class="progress-bar-container">
+                            <div
+                                class="progress-bar"
+                                id="plan-progress"
+                                style="width: 75%"
+                            ></div>
+                        </div>
+                        <small>75% complete - 3/4 weeks done</small>
+                        <button
+                            class="btn-solid small-btn"
+                            style="
+                                background: var(--purple-accent);
+                                color: #ffffff;
+                                margin-top: 15px;
+                            "
+                            onclick="openModal('plan-select-modal')"
+                        >
+                            Browse Plans
+                        </button>
+                    </div>
+
+                    <div class="leaderboard-card">
+                        <div class="leaderboard-header">
+                            <h3>🏆 Campus Leaderboard (Points)</h3>
+                        </div>
+                        <ol>
+                            <li>Brend06 (MSU-IIT)<span>15,200 pts</span></li>
+                            <li>01Regie (MSU-IIT)<span>14,800 pts</span></li>
+                            <li>Memong (MSU-IIT)<span>12,500 pts</span></li>
+                        </ol>
+                        <button
+                            class="btn-solid small-btn"
+                            style="
+                                background: var(--purple-accent);
+                                color: #ffffff;
+                                margin-top: 15px;
+                            "
+                            onclick="openModal('leaderboard-info-modal')"
+                        >
+                            View Full Leaderboard
+                        </button>
+                    </div>
                 </div>
 
-                <div class="leaderboard-card">
-                    <h3>🏆 Campus Leaderboard (Points)</h3>
+                <div class="workout-metrics-grid">
+                    <div class="workout-detail-card">
+                        <h3>
+                            🏋️ Today's Session: Push Day (Completed 3/5
+                            Exercises)
+                        </h3>
+                        <ul class="exercise-list">
+                            <li class="done">
+                                <i class="fas fa-check-circle"></i> Bench Press:
+                                3 sets x 8 reps (70kg)
+                            </li>
+                            <li class="done">
+                                <i class="fas fa-check-circle"></i> Overhead
+                                Press: 3 sets x 10 reps (30kg)
+                            </li>
+                            <li class="current">
+                                <i class="fas fa-arrow-right"></i> Current:
+                                Incline Dumbbell Press: 3 sets x 12 reps
+                            </li>
+                            <li>
+                                <i class="fas fa-circle"></i> Triceps Pushdown:
+                                4 sets x 15 reps
+                            </li>
+                            <li>
+                                <i class="fas fa-circle"></i> Lateral Raises: 4
+                                sets x 12 reps
+                            </li>
+                        </ul>
+                        <button
+                            class="btn-solid small-btn"
+                            style="
+                                background: var(--purple-accent);
+                                color: white;
+                                margin-top: 15px;
+                            "
+                            onclick="openModal('workout-detail-modal')"
+                        >
+                            View Full Workout
+                        </button>
+                    </div>
+
+                    <div class="detailed-metrics-grid">
+                        <div class="metric-card">
+                            <i class="fas fa-heartbeat"></i>
+                            <h4>Avg. Heart Rate</h4>
+                            <p>135 BPM</p>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fas fa-running"></i>
+                            <h4>Distance Covered</h4>
+                            <p>45.2 km (Last Week)</p>
+                        </div>
+                        <div class="metric-card">
+                            <i class="fa-solid fa-repeat"></i>
+                            <h4>Total Reps (This Month)</h4>
+                            <p>1,450</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="milestone-gamification-grid">
+                    <div class="milestone-card">
+                     <h3>🌟 Milestones &amp; Achievements</h3>
+                        <div class="milestone-badges">
+                            <span
+                                class="badge yellow"
+                                title="Achieved 1st Weight Loss Goal"
+                                ><i class="fas fa-trophy"></i> 10KG CLUB</span
+                            >
+                            <span
+                                class="badge blue"
+                                title="Completed 30 Workouts in a row"
+                                ><i class="fas fa-medal"></i> Streak
+                                Master</span
+                            >
+                            <span
+                                class="badge gray"
+                                title="Next Milestone: Win a 1-month leaderboard contest"
+                                ><i class="fas fa-lock"></i> Competitive</span
+                            >
+                        </div>
+                         <button class="btn-solid small-btn" style="
+                             background: var(--purple-accent);
+                              color: #ffffff;
+                              margin-top: 15px;
+                            "
+                            onclick="openModal('milestone-modal')" >
+                          View All Badges
+                         </button>
+                    </div>
+
+                    <div class="recommendations-card">
+    <h3>💡 Tips &amp; Recovery</h3>
+    <p>
+        You completed a heavy push day. Don't forget to
+        stretch your chest and ensure 8 hours of sleep
+        tonight!
+    </p>
+    <button 
+        class="btn-solid small-btn" 
+        style="
+            background: var(--purple-accent);
+            color: #ffffff;
+            margin-top: 15px;
+        "
+        onclick="openModal('recovery-modal')" >
+        View Recovery Guide
+    </button>
+</div>
+                </div>
+
+                <div class="main-graph-card">
+                    <h3>Progress Visualization (Weight Trend)</h3>
+                    <canvas id="progressChart"></canvas>
+                </div>
+            </section>
+        </div>
+
+        <div id="membership" class="page-section">
+            <section class="membership-full">
+                <h2 class="section-title">OUR MEMBERSHIP TIERS</h2>
+
+                <div class="plans-container" id="plan-cards-top">
+                    <div class="plan-card">
+                        <h3 class="plan-title">Quick Climb (Day Pass)</h3>
+                        <div class="plan-price">₱120<small>/week</small></div>
+                        <p class="plan-desc">
+                            Single-day or single-week access to standard gym
+                            equipment. Perfect for someone who's interested.
+                        </p>
+                        <div class="plan-actions">
+                            <a
+                                href="#membership"
+                                class="btn-link"
+                                onclick="handleLearnMore('quick-climb-detail')"
+                                >Learn More</a
+                            >
+                            <a
+                                href="#membership"
+                                class="btn-solid"
+                                onclick="openModal('login-modal')"
+                                >Join Now</a
+                            >
+                        </div>
+                    </div>
+
+                    <div class="plan-card">
+                        <h3 class="plan-title">Basic Kitty Plan</h3>
+                        <div class="plan-price">₱399<small>/mo*</small></div>
+                        <p class="plan-desc">
+                            1-month access to standard gym equipment. Perfect
+                            for beginners starting their prowl.
+                        </p>
+                        <div class="plan-actions">
+                            <a
+                                href="#membership"
+                                class="btn-link"
+                                onclick="handleLearnMore('basic-kitty-detail')"
+                                >Learn More</a
+                            >
+                            <a
+                                href="#membership"
+                                class="btn-solid"
+                                onclick="openModal('login-modal')"
+                                >Join Now</a
+                            >
+                        </div>
+                    </div>
+
+                    <div class="plan-card alpha-card-full">
+                        <div class="best-value-tag">Best Value</div>
+                        <h3 class="plan-title">Lynx Level Premium</h3>
+                        <div class="plan-price">₱699<small>/mo*</small></div>
+                        <p class="plan-desc">
+                            Premium access. All equipment, Unlimited Group
+                            classes, and Sauna access.
+                        </p>
+                        <div class="plan-actions">
+                            <a
+                                href="#membership"
+                                class="btn-link"
+                                onclick="handleLearnMore('alpha-cat-detail')"
+                                >Learn More</a
+                            >
+                            <a
+                                href="#membership"
+                                class="btn-solid"
+                                onclick="openModal('login-modal')"
+                                >Join Now</a
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-section-background">
+                    <div id="quick-climb-detail" class="detail-section">
+                        <h2 class="detail-headline">
+                            Quick Climb - The Flexible Fix
+                        </h2>
+                        <div class="detail-content-wrapper">
+                            <div class="detail-text">
+                                <p>
+                                    Perfect for travelers, students on break, or
+                                    those who prefer pay-as-you-go flexibility.
+                                    Get full access to the gym floor when you
+                                    need it most, without the monthly
+                                    commitment.
+                                </p>
+                                <ul class="features-list">
+                                    <li>
+                                        <i class="fas fa-calendar-alt"></i>
+                                        Non-Committal: Choose a 1-day or 1-week
+                                        pass.
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-weight-hanging"></i>
+                                        Full Floor Access: Utilize all standard
+                                        cardio and weight machines.
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-clock"></i> Anytime
+                                        Access: Visit during standard operating
+                                        hours.
+                                    </li>
+                                </ul>
+                                <button
+                                    class="btn-join-purple"
+                                    onclick="openModal('login-modal')"
+                                >
+                                    Join Quick Climb
+                                </button>
+                            </div>
+                            <div class="detail-image">
+                                <img
+                                    src="https://media.istockphoto.com/id/1277242852/photo/holding-weight-and-sitting.jpg?s=612x612&w=0&k=20&c=3sy-VVhUYjABpNEMI2aoruXQuOVb__-AUR6BzOHoSJg="
+                                    alt="Quick Climb Image"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-section-background alternate-bg">
+                    <div
+                        id="basic-kitty-detail"
+                        class="detail-section reversed-layout"
+                    >
+                        <h2 class="detail-headline">
+                            Basic Kitty Plan - Consistent Training
+                        </h2>
+                        <div class="detail-content-wrapper">
+                            <div class="detail-image">
+                                <img
+                                    src="https://media.istockphoto.com/id/940552590/photo/woman-doing-battle-rope-workout-at-gym.jpg?s=612x612&w=0&k=20&c=CiLp9B1pQ5cgqWbV3pGnGoPiJjvqNA1Shk_0YJPKdSs="
+                                    alt="Basic Kitty Image"
+                                />
+                            </div>
+                            <div class="detail-text">
+                                <p>
+                                    Your entry point into regular fitness. Ideal
+                                    for building fundamental strength and
+                                    establishing a consistent workout routine at
+                                    an unbeatable monthly price.
+                                </p>
+                                <ul class="features-list">
+                                    <li>
+                                        <i class="fas fa-check-circle"></i>
+                                        Monthly Commitment: Affordable 1-month
+                                        rolling contract.
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-dumbbell"></i> Standard
+                                        Equipment: Unlimited use of core gym
+                                        equipment.
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-wifi"></i> Free WiFi:
+                                        Stay connected while you train.
+                                    </li>
+                                </ul>
+                                <button
+                                    class="btn-join-purple"
+                                    onclick="openModal('login-modal')"
+                                >
+                                    Join Basic Kitty
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="detail-section-background">
+                    <div id="alpha-cat-detail" class="detail-section">
+                        <h2 class="detail-headline">
+                            Lynx Level Premium - The Full Experience
+                        </h2>
+                        <div class="detail-content-wrapper">
+                            <div class="detail-text">
+                                <p>
+                                    For the serious athlete who demands the
+                                    best. Unlock all premium amenities, bring a
+                                    friend, and enjoy exclusive discounts on
+                                    everything the gym offers.
+                                </p>
+                                <ul class="features-list">
+                                    <li>
+                                        <i class="fas fa-star"></i> Premium
+                                        Access: All equipment, including
+                                        specialized gear.
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-users"></i> Unlimited
+                                        Classes: Free access to all group
+                                        classes (Yoga, Spin, HIIT).
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-hot-tub"></i> Wellness
+                                        Amenities: Sauna, steam room, and
+                                        hydro-massage.
+                                    </li>
+                                    <li>
+                                        <i class="fas fa-handshake"></i> Bring a
+                                        Guest: Bring a friend anytime for free!
+                                    </li>
+                                </ul>
+                                <button
+                                    class="btn-join-purple"
+                                    onclick="openModal('login-modal')"
+                                >
+                                    Join Lynx Level
+                                </button>
+                            </div>
+                            <div class="detail-image">
+                                <img
+                                    src="https://media.istockphoto.com/id/1133367485/photo/young-couple-is-working-out-at-gym-attractive-woman-and-handsome-muscular-man-are-training-in.jpg?s=612x612&w=0&k=20&c=idLw9DB43I0IyhSTL0AFbbBh9Mh84uNl3ZWpyDTQPkA="
+                                    alt="Alpha Cat Image"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-container" id="compare-plans">
+                    <h2 class="section-title">Compare Plans</h2>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th>Quick Climb</th>
+                                <th>Basic Kitty Plan</th>
+                                <th>Lynx Level Premium</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Gym Access</td>
+                                <td>1 Day / 1 Week</td>
+                                <td>Unlimited (1 Mo)</td>
+                                <td>Unlimited (1 Mo)</td>
+                            </tr>
+                            <tr>
+                                <td>Standard Equipment</td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Free WiFi</td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Group Classes</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Rewards & Discounts</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Bring a Guest Anytime</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Sauna Access</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Wellness Amenities</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-check"></i></td>
+                            </tr>
+                            <tr>
+                                <td>Drinks/Store Discount</td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td><i class="fas fa-times"></i></td>
+                                <td>50% Off</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <div id="store" class="page-section">
+            <section class="store-section">
+                <h2 class="section-title">THE PAW SHOP</h2>
+                <div class="store-grid-masonry">
+                    <div class="store-category-card apparel-card wide">
+                        <img src="photos/apparel.png" alt="Apparel" />
+                        <h3>Apparel: Train in Style</h3>
+                        <p>
+                            Branded performance t-shirts, compression shorts,
+                            leggings, and jackets designed for maximum mobility.
+                        </p>
+                        <a 
+    href="#error-502"
+    class="btn-solid" 
+    style="background: var(--purple-accent); color: #ffffff"
+    onclick="showErrorPage('502')"
+    onclick="showErrorPage('502')"
+>
+    Shop T-Shirts
+</a>
+                    </div>
+                    <div class="store-category-card gear-card wide">
+                        <img
+                            src="photos/gear.png
+                    "
+                            alt="Gear"
+                        />
+                        <h3>Gear Essentials</h3>
+                        <p>
+                            Insulated water bottles, microfiber towels, and
+                            durable gym bags.
+                        </p>
+                        <a 
+    href="#error-502" 
+    class="btn-solid"
+    style="background: var(--purple-accent); color: #ffffff"
+    onclick="showErrorPage('502')"
+    onclick="showErrorPage('502')"
+>
+    View Gear
+</a>
+                    </div>
+                    <div class="store-category-card accessories-card wide">
+                        <img src="photos/accessories.png" alt="Accessories" />
+                        <h3>Accessories</h3>
+                        <p>Yoga mats, resistance bands, lifting gloves.</p>
+                        <a 
+    href="#error-502" 
+    class="btn-solid"
+    style="background: var(--purple-accent); color: #ffffff"
+    onclick="showErrorPage('502')"
+>
+    See Accessories
+</a>
+                    </div>
+                    <div class="store-category-card supplements-card wide">
+                        <img src="photos/supplements.png" alt="Supplements" />
+                        <h3>Supplements: Fuel</h3>
+                        <p>
+                            Protein powders, energy bars, pre-workouts, and
+                            essential vitamins.
+                        </p>
+                        <a 
+    href="#error-502" 
+    class="btn-solid" 
+    style="background: var(--purple-accent); color: #ffffff"
+    onclick="showErrorPage('502')"
+>
+    Explore Nutrition
+</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="community" class="page-section">
+            <section class="community-section">
+                <h2 class="section-title">The Purrfectly Fit Campus Hub</h2>
+
+                <div class="community-tabs">
+                    <button class="tab-btn active" data-tab="feed">
+                        <i class="fas fa-rss"></i> Global Feed
+                    </button>
+                    <button class="tab-btn" data-tab="campus">
+                        <i class="fas fa-university"></i> Connect by Campus
+                    </button>
+                    <button class="tab-btn" data-tab="chat">
+                        <i class="fas fa-comment-dots"></i> Live Chat
+                    </button>
+                </div>
+
+                <div class="community-content-wrapper">
+                    <div class="tab-content active" id="feed">
+                 <a 
+    href="#" 
+    class="btn-solid post-btn" 
+    style="
+        background: var(--purple-accent);
+        color: white;
+        margin-bottom: 20px;
+    "
+    onclick="event.preventDefault(); openModal('login-modal');"
+>
+    Start a New Post
+</a>
+
+                        <div class="post-card">
+                            <div class="post-header">
+                                <i class="fas fa-medal"></i>
+                                <h4 class="campus-name">MSU-IIT</h4>
+                                <span class="post-time">2h ago</span>
+                            </div>
+                            <h3 class="post-title">New Bench PR! 💪</h3>
+                            <p class="post-content">
+                                Just smashed a new squat PR! Thanks to the
+                                amazing atmosphere at the main campus gym
+                                tonight. Who's hitting legs tomorrow?
+                            </p>
+                            <div class="post-actions">
+                                <span class="action-item"
+                                    ><i class="fas fa-heart"></i> 45 Likes</span
+                                >
+                                <span class="action-item" onclick="openModal('login-modal')">
+    <i class="fas fa-comment-alt"></i> 12 Comments
+</span>
+                                <span class="action-item" onclick="copyLinkFeedback(this)">
+    <i class="fas fa-share-alt"></i> Share
+</span>
+                            </div>
+                        </div>
+
+                        <div class="post-card reminder-post">
+                            <div class="post-header">
+                                <i class="fas fa-exclamation-triangle"></i>
+                                <h4 class="campus-name">SYSTEM REMINDER</h4>
+                                <span class="post-time">5h ago</span>
+                            </div>
+                            <h3
+                                class="post-title"
+                                style="color: var(--yellow-accent)"
+                            >
+                                Equipment Check
+                            </h3>
+                            <p class="post-content">
+                                Reminder: The MSU-IIT Tuesday night HIIT class
+                                with Coach Leo is fully booked! Please use the
+                                app to check in or cancel your spot.
+                            </p>
+                            <div class="post-actions">
+                                <span class="action-item"
+                                    ><i class="fas fa-thumbs-up"></i> 68
+                                    Likes</span
+                                >
+                                <span class="action-item" onclick="openModal('login-modal')">
+    <i class="fas fa-comment-alt"></i> 5 Comments
+</span>
+<span class="action-item" onclick="copyLinkFeedback(this)">
+    <i class="fas fa-share-alt"></i> Share
+</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="campus">
+                        <h3>Select a Campus to Filter Posts/Chat</h3>
+                        <div class="campus-grid">
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-university"></i> MSU-Main</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-bolt"></i> MSU-IIT</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-ship"></i> MSU-TCTO</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-fish"></i> MSU-Naawan</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-map-marked-alt"></i>
+                                MSU-Maguindanao</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-star"></i> MSU-General
+                                Santos</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-mountain"></i> MSU-Sulu</a
+                            >
+                            <a href="javascript:void(0)" class="campus-link"
+                                ><i class="fas fa-tree"></i> MSU-Buug</a
+                            >
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="chat">
+                        <div class="chat-panel">
+    <h3>Chat: MSU - Iligan Institute of Technology</h3>
+    <div class="chat-messages">
+        <div class="chat-bubble received">
+            Hey, anyone going to the gym around 7 PM?
+        </div>
+        <div class="chat-bubble sent">
+            I am! Planning a back day. Need a spotter?
+        </div>
+        <div class="chat-bubble received">
+            Sounds great! See you there. 🦁
+        </div>
+    </div>
+    <div class="chat-input-area">
+        <input type="text" placeholder="Type a message...">
+        <button onclick="openModal('login-modal')"> 
+            <i class="fas fa-paper-plane"></i>
+        </button>
+    </div>
+</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <footer id="main-footer">
+            <p>Follow us</p>
+            <div class="social-icons">
+                <a
+                    href="https://www.facebook.com/abdulkarim.carim"
+                    target="_blank"
+                >
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a
+                    href="https://www.instagram.com/j_exonn?igsh=MWw5M2luMTczNGo1Zg=="
+                    target="_blank"
+                >
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+                <a href="https://www.x.com/PurrfectlyFit" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                </a>
+
+                <a href="https://www.youtube.com/PurrfectlyFit" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            <p class="footer-copy">
+                &copy; 2023 Purrfectly Fit Gym. All rights reserved.
+            </p>
+        </footer>
+
+        <div id="login-modal" class="modal" style="display: none">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeModal('login-modal')"
+                    >×</span
+                >
+                <h2>Log In</h2>
+                <form onsubmit="handleLoginSubmit(); return false;">
+                    <input
+                        type="email"
+                        placeholder="Email Address"
+                        required=""
+                    />
+                    <input type="password" placeholder="Password" required="" />
+                    <button type="submit" class="btn-solid full-width">
+                        Log In
+                    </button>
+                </form>
+                <div class="form-footer">
+                    <a
+                        href="javascript:void(0)"
+                        onclick="switchModal('login-modal', 'forgot-password-modal')"
+                        >Forgot Password?</a
+                    >
+                    <p>
+                        Don't have an account?
+                        <a
+                            href="javascript:void(0)"
+                            onclick="switchModal('login-modal', 'signup-modal')"
+                            >Sign Up</a
+                        >
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div id="signup-modal" class="modal" style="display: none">
+            <div class="modal-content">
+                <span class="close-btn" onclick="closeModal('signup-modal')"
+                    >×</span
+                >
+                <h2>Sign Up</h2>
+                <form onsubmit="handleSignupSubmit(); return false;">
+                    <input type="text" placeholder="Full Name" required="" />
+                    <input
+                        type="email"
+                        placeholder="Email Address"
+                        required=""
+                    />
+                    <input
+                        type="password"
+                        placeholder="Create Password"
+                        required=""
+                    />
+                    <button type="submit" class="btn-solid full-width">
+                        Create Account
+                    </button>
+                </form>
+                <div class="form-footer">
+                    <p>
+                        Already have an account?
+                        <a
+                            href="javascript:void(0)"
+                            onclick="switchModal('signup-modal', 'login-modal')"
+                            >Log In</a
+                        >
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div id="forgot-password-modal" class="modal">
+            <div class="modal-content">
+                <span
+                    class="close-btn"
+                    onclick="closeModal('forgot-password-modal')"
+                    >&times;</span
+                >
+                <h2>Reset Password</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px">
+                    Enter your email address to receive a password reset link.
+                </p>
+                <form onsubmit="handleResetPasswordSubmit(); return false;">
+                    <input type="email" placeholder="Email Address" required />
+                    <button
+                        type="submit"
+                        class="btn-solid full-width"
+                        style="background: var(--purple-accent)"
+                    >
+                        Send Reset Link
+                    </button>
+                </form>
+                <div class="form-footer">
+                    <p>
+                        Remembered your password?
+                        <a
+                            href="javascript:void(0)"
+                            onclick="switchModal('forgot-password-modal', 'login-modal')"
+                            >Log In</a
+                        >
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div id="plan-select-modal" class="modal">
+            <div class="modal-content">
+                <span
+                    class="close-btn"
+                    onclick="closeModal('plan-select-modal')"
+                    >&times;</span
+                >
+                <h2>Choose Your Next Fitness Journey</h2>
+                <p style="color: var(--text-muted); margin-bottom: 30px">
+                    Select a plan to view details and start tracking your
+                    progress.
+                </p>
+
+                <div class="plan-options-container">
+                    <div
+                        class="plan-option"
+                        onclick="selectPlanAndLogin('Massive Calorie Burn')"
+                    >
+                        <i
+                            class="fas fa-fire-alt plan-icon"
+                            style="color: var(--red-accent)"
+                        ></i>
+                        <div class="plan-details">
+                            <h3 class="plan-title">Phoenix Rising</h3>
+                            <p class="plan-desc">
+                                4-week intense weight loss program focusing on
+                                HIIT.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="plan-option"
+                        onclick="selectPlanAndLogin('Grizzly Strength')"
+                    >
+                        <i
+                            class="fas fa-dumbbell plan-icon"
+                            style="color: var(--neon-blue)"
+                        ></i>
+                        <div class="plan-details">
+                            <h3 class="plan-title">Grizzly Strength</h3>
+                            <p class="plan-desc">
+                                8-week progressive overload for maximum muscle
+                                hypertrophy.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div
+                        class="plan-option"
+                        onclick="selectPlanAndLogin('Marathon Prep')"
+                    >
+                        <i
+                            class="fas fa-running plan-icon"
+                            style="color: var(--green-accent)"
+                        ></i>
+                        <div class="plan-details">
+                            <h3 class="plan-title">Marathon Prep</h3>
+                            <p class="plan-desc">
+                                12-week road map to build running stamina and
+                                endurance.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <button
+                    class="btn-solid small-btn"
+                    onclick="switchModal('plan-select-modal', 'login-modal')"
+                    style="
+                        background: var(--purple-accent);
+                        color: #ffffff;
+                        margin-top: 20px;
+                    "
+                >
+                    More Plans
+                </button>
+            </div>
+        </div>
+
+        <div id="leaderboard-info-modal" class="modal">
+            <div class="modal-content">
+                <span
+                    class="close-btn"
+                    onclick="closeModal('leaderboard-info-modal')"
+                    >&times;</span
+                >
+                <h2>🏆 Campus Leaderboard Info</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px">
+                    See how you stack up against the competition!
+                </p>
+
+                <div class="leaderboard-detail-list">
                     <ol>
-                        <li>Alpha Cat <span>15,200 pts</span></li>
-                        <li>Lion King <span>14,800 pts</span></li>
-                        <li>Slytherin <span>12,500 pts</span></li>
+                        <li>
+                            <span class="rank">#1</span> Brend06 (MSU-Main)
+                            <span class="points">15,200 pts</span>
+                        </li>
+                        <li>
+                            <span class="rank">#2</span> 01Regie (MSU-Main)
+                            <span class="points">14,800 pts</span>
+                        </li>
+                        <li>
+                            <span class="rank">#3</span> Memong (MSU-IIT)
+                            <span class="points">12,500 pts</span>
+                        </li>
+                        <li>
+                            <span class="rank">#4</span> Gwapss11 (MSU-General)
+                            <span class="points">10,100 pts</span>
+                        </li>
+                        <li>
+                            <span class="rank">#5</span> K1erl (MSU-TCTO)
+                            <span class="points">9,900 pts</span>
+                        </li>
                     </ol>
-                    <button class="btn-link">View Challenges</button>
+                </div>
+
+                <div class="info-and-cta">
+                    <div class="points-info-trigger">
+                        <i class="fas fa-question-circle"></i>
+                        <span>How are points earned?</span>
+
+                        <div class="points-tooltip" id="points-tooltip">
+                            <span
+                                class="tooltip-close-btn"
+                                onclick="document.getElementById('points-tooltip').style.display = 'none';"
+                                >&times;</span
+                            >
+                            <h4>Earning Points:</h4>
+                            <ul>
+                                <li>
+                                    <i class="fas fa-running"></i> Finish a
+                                    Daily task: 100 pts
+                                </li>
+                                <li>
+                                    <i class="fas fa-clock"></i> Log a Workout
+                                    (30+ min): 50 pts
+                                </li>
+                                <li>
+                                    <i class="fas fa-comment-alt"></i> Post in
+                                    Community: 10 pts
+                                </li>
+                                <li>
+                                    <i class="fas fa-trophy"></i> Win a Weekly
+                                    Challenge: 500 pts
+                                </li>
+                                <li>
+                                    <i class="fas fa-refresh"></i> Resets Every
+                                    Month.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <button
+                        class="btn-solid"
+                        style="
+                            background: var(--purple-accent);
+                            color: #ffffff;
+                            margin-top: 15px;
+                        "
+                        onclick="joinLeaderboardAndLogin()"
+                    >
+                        Join Now & Start Competing!
+                    </button>
                 </div>
             </div>
+        </div>
 
-            <div class="workout-metrics-grid">
-                <div class="workout-detail-card">
-                    <h3>🏋️ Today's Session: Push Day (Completed 3/5 Exercises)</h3>
-                    <ul class="exercise-list">
-                        <li class="done"><i class="fas fa-check-circle"></i> Bench Press: 3 sets x 8 reps (70kg)</li>
-                        <li class="done"><i class="fas fa-check-circle"></i> Overhead Press: 3 sets x 10 reps (30kg)</li>
-                        <li class="current"><i class="fas fa-arrow-right"></i> **Current:** Incline Dumbbell Press: 3 sets x 12 reps</li>
-                        <li><i class="fas fa-circle"></i> Triceps Pushdown: 4 sets x 15 reps</li>
-                        <li><i class="fas fa-circle"></i> Lateral Raises: 4 sets x 12 reps</li>
+        <div id="workout-detail-modal" class="modal">
+            <div class="modal-content">
+                <span
+                    class="close-btn"
+                    onclick="closeModal('workout-detail-modal')"
+                    >&times;</span
+                >
+                <h2>🏋️ Push Day Session Details</h2>
+                <p style="color: var(--text-muted); margin-bottom: 20px">
+                    **Feline Shred (Phase 2)** | Focus: Upper Body Strength
+                </p>
+
+                <div class="workout-log-container">
+                    <ul class="full-exercise-log">
+                        <li class="exercise-item done">
+                            <div class="ex-header">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Bench Press</span>
+                                <small>Target: 3 sets</small>
+                            </div>
+                            <div class="set-details">
+                                <span>Set 1: 8 reps (70kg)</span>
+                                <span>Set 2: 8 reps (70kg)</span>
+                                <span>Set 3: 8 reps (70kg)</span>
+                            </div>
+                        </li>
+
+                        <li class="exercise-item done">
+                            <div class="ex-header">
+                                <i class="fas fa-check-circle"></i>
+                                <span>Overhead Press</span>
+                                <small>Target: 3 sets</small>
+                            </div>
+                            <div class="set-details">
+                                <span>Set 1: 10 reps (30kg)</span>
+                                <span>Set 2: 10 reps (30kg)</span>
+                                <span>Set 3: 10 reps (30kg)</span>
+                            </div>
+                        </li>
+
+                        <li class="exercise-item current">
+                            <div class="ex-header">
+                                <i class="fas fa-arrow-right"></i>
+                                <span>Incline Dumbbell Press</span>
+                                <small>Target: 3 sets</small>
+                            </div>
+                            <div class="set-details">
+                                <span>Set 1: 12 reps (20kg)</span>
+                                <span>Set 2: 12 reps (20kg)</span>
+                                <span>Set 3: Pending</span>
+                            </div>
+                        </li>
+
+                        <li class="exercise-item">
+                            <div class="ex-header">
+                                <i class="fas fa-circle"></i>
+                                <span>Triceps Pushdown</span>
+                                <small>Target: 3 sets</small>
+                            </div>
+                            <div class="set-details">
+                                <span>Set 1: 15 reps (15kg)</span>
+                                <span>Set 2: 15 reps (15kg)</span>
+                                <span>Set 3: 15 reps (15kg)</span>
+                            </div>
+                        </li>
+
+                        <li class="exercise-item">
+                            <div class="ex-header">
+                                <i class="fas fa-circle"></i>
+                                <span>Lateral Raises</span>
+                                <small>Target: 3 sets</small>
+                            </div>
+                            <div class="set-details">
+                                <span>Set 1: 12 reps (8kg)</span>
+                                <span>Set 2: 12 reps (8kg)</span>
+                                <span>Set 3: 12 reps (8kg)</span>
+                            </div>
+                        </li>
                     </ul>
-                    <button class="btn-solid small-btn" style="background: var(--purple-accent); color: white; margin-top: 15px;">Log Next Set</button>
                 </div>
-
-                <div class="detailed-metrics-grid">
-                    <div class="metric-card">
-                        <i class="fas fa-heartbeat"></i>
-                        <h4>Avg. Heart Rate</h4>
-                        <p>135 BPM</p>
-                    </div>
-                    <div class="metric-card">
-                        <i class="fas fa-running"></i>
-                        <h4>Distance Covered</h4>
-                        <p>45.2 km (Last Week)</p>
-                    </div>
-                    <div class="metric-card">
-                        <i class="fas fa-biceps"></i>
-                        <h4>Total Reps (This Month)</h4>
-                        <p>1,450</p>
-                    </div>
-                </div>
+                <button
+                    class="btn-solid full-width"
+                    style="background: var(--purple-accent); margin-top: 25px; color: #ffffff;"
+                    onclick="logSetAndLogin()"
+                >
+                    Log Next Set to Continue
+                </button>
             </div>
-            
-            <div class="milestone-gamification-grid">
-                <div class="milestone-card">
-                    <h3>🌟 Milestones & Achievements</h3>
-                    <div class="milestone-badges">
-                        <span class="badge yellow" title="Achieved 1st Weight Loss Goal"><i class="fas fa-trophy"></i> 10KG CLUB</span>
-                        <span class="badge blue" title="Completed 30 Workouts in a row"><i class="fas fa-medal"></i> Streak Master</span>
-                        <span class="badge gray" title="Next Milestone: Bench Press 100kg"><i class="fas fa-lock"></i> 100KG BENCH</span>
-                    </div>
-                    <button class="btn-link">View All Badges</button>
+        </div>
+
+<div id="milestone-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('milestone-modal')">&times;</span>
+        <h2>🏆 Your Achievement Gallery</h2>
+        <p style="color: var(--text-muted); margin-bottom: 20px;">
+            Milestones unlocked: 3/8 | Next up: Weekly Warrior!
+        </p>
+
+        <div class="badge-gallery-container">
+            <div class="milestone-badge-grid">
+                <div class="milestone-item-row">
+                    <span class="badge yellow achieved" title="Achieved 1st Weight Loss Goal">
+                        <i class="fas fa-trophy"></i>
+                        <p class="badge-title">10KG CLUB</p>
+                    </span>
+                    <small class="achieved-date">Unlocked: 05/20</small>
                 </div>
-
-                <div class="recommendations-card">
-                    <h3>💡 Tips & Recovery</h3>
-                    <p>You completed a heavy push day. Don't forget to **stretch your chest** and ensure 8 hours of sleep tonight!</p>
-                    <button class="btn-link">View Recovery Guide</button>
+                <div class="milestone-item-row">
+                    <span class="badge blue achieved" title="Completed 30 Workouts in a row">
+                        <i class="fas fa-medal"></i>
+                        <p class="badge-title">Streak Master</p>
+                    </span>
+                    <small class="achieved-date">Unlocked: 06/15</small>
                 </div>
-            </div>
-
-            <div class="main-graph-card">
-                <h3>Progress Visualization (Weight Trend - Color Coded)</h3>
-                <canvas id="progressChart"></canvas>
-            </div>
-        </section>
-    </div>
-
-    <div id="membership" class="page-section">
-        <section class="membership-full">
-            <h2 class="section-title">OUR MEMBERSHIP TIERS</h2>
-            
-            <div class="plans-container" id="plan-cards-top">
-                <div class="plan-card">
-                    <h3 class="plan-title">Quick Climb (Day Pass)</h3>
-                    <div class="plan-price">P150<small>/day</small></div>
-                    <p class="plan-desc">Single-day or single-week access to standard gym equipment. Perfect for visitors.</p>
-                    <div class="plan-actions">
-                        <a href="#quick-climb-detail" class="btn-link" onclick="scrollToDetail('quick-climb-detail')">Learn More</a>
-                        <a href="#" class="btn-solid">Join Now</a>
-                    </div>
+                <div class="milestone-item-row">
+                    <span class="badge red achieved" title="Hit a 1 Rep Max Personal Record">
+                        <i class="fas fa-fire"></i>
+                        <p class="badge-title">PR Breaker</p>
+                    </span>
+                    <small class="achieved-date">Unlocked: 07/01</small>
                 </div>
-
-                <div class="plan-card">
-                    <h3 class="plan-title">Basic Kitty Plan</h3>
-                    <div class="plan-price">P399<small>/mo</small></div>
-                    <p class="plan-desc">1-month access to standard gym equipment. Perfect for beginners starting their prowl.</p>
-                    <div class="plan-actions">
-                        <a href="#basic-kitty-detail" class="btn-link" onclick="scrollToDetail('basic-kitty-detail')">Learn More</a>
-                        <a href="#" class="btn-solid">Join Now</a>
-                    </div>
-                </div>
-
-                <div class="plan-card alpha-card-full">
-                    <div class="best-value-tag">Best Value</div>
-                    <h3 class="plan-title">Alpha Cat Premium</h3>
-                    <div class="plan-price">P699<small>/mo</small></div>
-                    <p class="plan-desc">Premium access. All equipment, Unlimited Group classes, and Sauna access.</p>
-                    <div class="plan-actions">
-                        <a href="#alpha-cat-detail" class="btn-link" onclick="scrollToDetail('alpha-cat-detail')">Learn More</a>
-                        <a href="#" class="btn-solid">Join Now</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="detail-section-background">
-                <div id="quick-climb-detail" class="detail-section">
-                    <h2 class="detail-headline">[Quick Climb] The Flexible Fix</h2>
-                    <div class="detail-content-wrapper">
-                        <div class="detail-text">
-                            <p>Perfect for travelers, students on break, or those who prefer pay-as-you-go flexibility. Get full access to the gym floor when you need it most, without the monthly commitment.</p>
-                            <ul class="features-list">
-                                <li><i class="fas fa-calendar-alt"></i> **Non-Committal:** Choose a 1-day or 1-week pass.</li>
-                                <li><i class="fas fa-weight-hanging"></i> **Full Floor Access:** Utilize all standard cardio and weight machines.</li>
-                                <li><i class="fas fa-clock"></i> **Anytime Access:** Visit during standard operating hours.</li>
-                                <li><i class="fas fa-map-marker-alt"></i> **Single Campus Use:** Access to the purchasing campus only.</li>
-                            </ul>
-                            <button class="btn-join-purple" onclick="alert('Joining Quick Climb!')">Join Quick Climb</button>
-                        </div>
-                        <div class="detail-image">
-                            <img src="https://media.istockphoto.com/id/1277242852/photo/holding-weight-and-sitting.jpg?s=612x612&w=0&k=20&c=3sy-VVhUYjABpNEMI2aoruXQuOVb__-AUR6BzOHoSJg=" alt="Quick Climb Image">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="detail-section-background alternate-bg">
-                <div id="basic-kitty-detail" class="detail-section reversed-layout">
-                    <h2 class="detail-headline">[Basic Kitty Plan] Consistent Training</h2>
-                    <div class="detail-content-wrapper">
-                        <div class="detail-image">
-                            <img src="https://media.istockphoto.com/id/940552590/photo/woman-doing-battle-rope-workout-at-gym.jpg?s=612x612&w=0&k=20&c=CiLp9B1pQ5cgqWbV3pGnGoPiJjvqNA1Shk_0YJPKdSs=" alt="Basic Kitty Image">
-                        </div>
-                        <div class="detail-text">
-                            <p>Your entry point into regular fitness. Ideal for building fundamental strength and establishing a consistent workout routine at an unbeatable monthly price.</p>
-                            <ul class="features-list">
-                                <li><i class="fas fa-check-circle"></i> **Monthly Commitment:** Affordable 1-month rolling contract.</li>
-                                <li><i class="fas fa-dumbbell"></i> **Standard Equipment:** Unlimited use of core gym equipment.</li>
-                                <li><i class="fas fa-door-open"></i> **Multi-Campus:** Access up to 3 select campus locations.</li>
-                                <li><i class="fas fa-wifi"></i> **Free WiFi:** Stay connected while you train.</li>
-                            </ul>
-                            <button class="btn-join-purple" onclick="alert('Joining Basic Kitty Plan!')">Join Basic Kitty</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="detail-section-background">
-                <div id="alpha-cat-detail" class="detail-section">
-                    <h2 class="detail-headline">[Alpha Cat Premium] The Full Experience</h2>
-                    <div class="detail-content-wrapper">
-                        <div class="detail-text">
-                            <p>For the serious athlete who demands the best. Unlock all premium amenities, bring a friend, and enjoy exclusive discounts on everything the gym offers.</p>
-                            <ul class="features-list">
-                                <li><i class="fas fa-star"></i> **Premium Access:** All equipment, including specialized gear.</li>
-                                <li><i class="fas fa-users"></i> **Unlimited Classes:** Free access to all group classes (Yoga, Spin, HIIT).</li>
-                                <li><i class="fas fa-hot-tub"></i> **Wellness Amenities:** Sauna, steam room, and hydro-massage.</li>
-                                <li><i class="fas fa-handshake"></i> **Bring a Guest:** Bring a friend anytime for free!</li>
-                            </ul>
-                            <button class="btn-join-purple" onclick="alert('Joining Alpha Cat Premium!')">Join Alpha Cat</button>
-                        </div>
-                        <div class="detail-image">
-                            <img src="https://media.istockphoto.com/id/1133367485/photo/young-couple-is-working-out-at-gym-attractive-woman-and-handsome-muscular-man-are-training-in.jpg?s=612x612&w=0&k=20&c=idLw9DB43I0IyhSTL0AFbbBh9Mh84uNl3ZWpyDTQPkA=" alt="Alpha Cat Image">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-
-            <div class="comparison-container" id="compare-plans">
-                <h2 class="section-title">[Compare Plans]</h2>
-                <table class="comparison-table">
-                    <thead>
-                        <tr>
-                            <th>Feature</th>
-                            <th>Quick Climb</th>
-                            <th>Basic Kitty</th>
-                            <th>Alpha Cat</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td>Gym Access</td><td>1 Day / 1 Week</td><td>Unlimited (1 Mo)</td><td>Unlimited (1 Mo)</td></tr>
-                        <tr><td>Standard Equipment</td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>Group Classes</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>Sauna Access</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>**Free WiFi**</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>**Rewards & Discounts**</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>**Bring a Guest Anytime**</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>**Wellness Amenities**</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-times"></i></td><td><i class="fas fa-check"></i></td></tr>
-                        <tr><td>**Drinks/Store Discount**</td><td><i class="fas fa-times"></i></td><td><i class="fas fa-times"></i></td><td>**50% Off**</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </section>
-    </div>
-
-    <div id="store" class="page-section">
-        <section class="store-section">
-            <h2 class="section-title">The Pro Shop: Train, Wear, Recover</h2>
-            <div class="store-grid-masonry">
-                <div class="store-category-card apparel-card wide">
-                    <img src="https://images.unsplash.com/photo-1521572173163-df6210f92d47?q=80&w=1587&auto=format&fit=crop" alt="Apparel">
-                    <h3>Apparel: Train in Style</h3>
-                    <p>Branded performance t-shirts, compression shorts, leggings, and jackets designed for maximum mobility.</p>
-                    <button class="btn-solid" style="background: var(--yellow-accent); color: #000;">Shop T-Shirts</button>
-                </div>
-                <div class="store-category-card gear-card tall">
-                    <img src="https://images.unsplash.com/photo-1549060279-7e1ad3aa4742?q=80&w=1528&auto=format&fit=crop" alt="Gear">
-                    <h3>Gear Essentials</h3>
-                    <p>Insulated water bottles, microfiber towels, and durable gym bags.</p>
-                    <button class="btn-solid">View Gear</button>
-                </div>
-                <div class="store-category-card accessories-card">
-                    <img src="https://images.unsplash.com/photo-1571745771321-4f114c02f1a2?q=80&w=1470&auto=format&fit=crop" alt="Accessories">
-                    <h3>Accessories</h3>
-                    <p>Yoga mats, resistance bands, lifting gloves.</p>
-                    <button class="btn-solid">See Accessories</button>
-                </div>
-                <div class="store-category-card supplements-card">
-                    <img src="https://images.unsplash.com/photo-1587570412856-78e063f9152a?q=80&w=1471&auto=format&fit=crop" alt="Supplements">
-                    <h3>Supplements: Fuel</h3>
-                    <p>Protein powders, energy bars, pre-workouts, and essential vitamins.</p>
-                    <button class="btn-solid" style="background: var(--neon-blue); color: #000;">Explore Nutrition</button>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <div id="community" class="page-section">
-        <section class="community-section">
-            <h2 class="section-title">The Purrfectly Fit Campus Hub</h2>
-            
-            <div class="community-tabs">
-                <button class="tab-btn active" data-tab="feed"><i class="fas fa-rss"></i> Global Feed</button>
-                <button class="tab-btn" data-tab="campus"><i class="fas fa-university"></i> Connect by Campus</button>
-                <button class="tab-btn" data-tab="chat"><i class="fas fa-comment-dots"></i> Live Chat</button>
-            </div>
-
-            <div class="community-content-wrapper">
                 
-                <div class="tab-content active" id="feed">
-                    <button class="btn-solid post-btn" style="background: var(--purple-accent); color: white; margin-bottom: 20px;">Start a New Post</button>
-                    
-                    <div class="post-card">
-                        <div class="post-header">
-                            <i class="fas fa-medal"></i>
-                            <h4 class="campus-name">MSU-General Santos</h4>
-                            <span class="post-time">2h ago</span>
-                        </div>
-                        <h3 class="post-title">New Bench PR! 💪</h3>
-                        <p class="post-content">Just smashed a new squat PR! Thanks to the amazing atmosphere at the main campus gym tonight. Who's hitting legs tomorrow?</p>
-                        <div class="post-actions">
-                            <span class="action-item"><i class="fas fa-heart"></i> 45 Likes</span>
-                            <span class="action-item"><i class="fas fa-comment-alt"></i> 12 Comments</span>
-                            <span class="action-item"><i class="fas fa-share-alt"></i> Share</span>
-                        </div>
-                    </div>
-
-                    <div class="post-card reminder-post">
-                        <div class="post-header">
-                            <i class="fas fa-exclamation-triangle"></i>
-                            <h4 class="campus-name">SYSTEM REMINDER</h4>
-                            <span class="post-time">5h ago</span>
-                        </div>
-                        <h3 class="post-title" style="color: var(--yellow-accent);">Equipment Check</h3>
-                        <p class="post-content">Reminder: The MSU-IIT Tuesday night HIIT class with Coach Leo is fully booked! Please use the app to check in or cancel your spot.</p>
-                        <div class="post-actions">
-                            <span class="action-item"><i class="fas fa-thumbs-up"></i> 68 Likes</span>
-                            <span class="action-item"><i class="fas fa-comment-alt"></i> 5 Comments</span>
-                        </div>
-                    </div>
+                <div class="milestone-item-row">
+                    <span class="badge orange in-progress" title="Log 7 workouts this week. (4/7 done)">
+                        <i class="fas fa-running"></i>
+                        <p class="badge-title">Weekly Warrior</p>
+                    </span>
+                    <small class="in-progress-detail">4/7 Workouts</small>
+                </div>
+                <div class="milestone-item-row">
+                    <span class="badge yellow in-progress" title="Complete 100 bodyweight reps in one session. (85 done)">
+                        <i class="fas fa-mountain"></i>
+                        <p class="badge-title">Bodyweight Beast</p>
+                    </span>
+                    <small class="in-progress-detail">85/100 Reps</small>
                 </div>
 
-                <div class="tab-content" id="campus">
-                    <h3>Select a Campus to Filter Posts/Chat</h3>
-                    <div class="campus-grid">
-                        <a href="#" class="campus-link"><i class="fas fa-university"></i> MSU-Main</a>
-                        <a href="#" class="campus-link"><i class="fas fa-bolt"></i> MSU-IIT</a>
-                        <a href="#" class="campus-link"><i class="fas fa-ship"></i> MSU-TCTO</a>
-                        <a href="#" class="campus-link"><i class="fas fa-fish"></i> MSU-Naawan</a>
-                        <a href="#" class="campus-link"><i class="fas fa-map-marked-alt"></i> MSU-Maguindanao</a>
-                        <a href="#" class="campus-link"><i class="fas fa-star"></i> MSU-General Santos</a>
-                        <a href="#" class="campus-link"><i class="fas fa-mountain"></i> MSU-Sulu</a>
-                        <a href="#" class="campus-link"><i class="fas fa-tree"></i> MSU-Buug</a>
-                    </div>
+                <div class="milestone-item-row">
+                    <span class="badge locked gray" title="Next Milestone: Win a 1-month leaderboard contest">
+                        <i class="fas fa-lock"></i>
+                        <p class="badge-title">Competitive</p>
+                    </span>
+                    <small class="locked-detail">Goal: Win Contest</small>
                 </div>
+            </div> </div> <button 
+            class="btn-solid full-width" 
+            style="background: var(--purple-accent); margin-top: 25px; color:#ffffff;"
+            onclick="switchModal('milestone-modal', 'login-modal')"
+        >
+            Log in to unlock new achievements!
+        </button>
+        
+    </div> </div>
 
-                <div class="tab-content" id="chat">
-                    <div class="chat-panel">
-                        <h3>Chat: MSU-IIT General Fitness</h3>
-                        <div class="chat-messages">
-                            <div class="chat-bubble received">
-                                Hey, anyone going to the gym around 7 PM?
-                            </div>
-                            <div class="chat-bubble sent">
-                                I am! Planning a back day. Need a spotter?
-                            </div>
-                            <div class="chat-bubble received">
-                                Sounds great! See you there. 🦁
-                            </div>
-                        </div>
-                        <div class="chat-input-area">
-                            <input type="text" placeholder="Type a message...">
-                            <button><i class="fas fa-paper-plane"></i></button>
-                        </div>
-                    </div>
+    <div id="recovery-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal('recovery-modal')">&times;</span>
+        <h2>🧘 Post-Workout Recovery Guide</h2>
+        <p style="color: var(--text-muted); margin-bottom: 25px;">
+            Maximize your gains by prioritizing recovery after a tough session.
+        </p>
+
+        <div class="recovery-section">
+            <div class="recovery-tip">
+                <i class="fas fa-bed"></i>
+                <div>
+                    <h3>Sleep: The Ultimate Repair</h3>
+                    <p>Aim for 7-9 hours of quality sleep. This is when Muscle Protein Synthesis peaks, repairing damaged tissue.</p>
                 </div>
-
             </div>
-        </section>
-    </div>
+            
+            <div class="recovery-tip">
+                <i class="fas fa-water"></i>
+                <div>
+                    <h3>Hydration & Nutrition</h3>
+                    <p>Drink plenty of water and consume a 3:1 carb-to-protein ratio meal within 60 minutes post-workout.</p>
+                </div>
+            </div>
 
+            <div class="recovery-tip">
+                <i class="fas fa-hand-holding-medical"></i>
+                <div>
+                    <h3>Active Recovery</h3>
+                    <p>Light movement (walking, foam rolling, gentle stretching) improves blood flow and speeds up lactic acid removal.</p>
+                </div>
+            </div>
 
-    <footer>
-        <p>Follow us</p>
-        <div class="social-icons">
-            <i class="fab fa-facebook-f"></i>
-            <i class="fab fa-instagram"></i>
-            <i class="fab fa-twitter"></i>
-            <i class="fab fa-youtube"></i> </div>
-        <p class="footer-copy">&copy; 2023 Purrfectly Fit Gym. All rights reserved.</p>
-    </footer>
-
-    <div id="login-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal('login-modal')">&times;</span>
-            <h2>Log In</h2>
-            <form>
-                <input type="email" placeholder="Email Address" required>
-                <input type="password" placeholder="Password" required>
-                <button type="submit" class="btn-solid full-width">Log In</button>
-            </form>
-            <div class="form-footer">
-                <a href="#" onclick="switchModal('login-modal', 'forgot-password-modal')">Forgot Password?</a>
-                <p>Don't have an account? <a href="#" onclick="switchModal('login-modal', 'signup-modal')">Sign Up</a></p>
+            <div class="recovery-tip">
+                <i class="fas fa-stopwatch"></i>
+                <div>
+                    <h3>Rest Days are Mandatory</h3>
+                    <p>Never skip a rest day. Overtraining leads to plateaus, burnout, and increased risk of injury.</p>
+                </div>
             </div>
         </div>
+        
+        <button 
+            class="btn-solid full-width" 
+            style="background: var(--green-accent); margin-top: 30px;"
+            onclick="closeModal('recovery-modal')"
+        >
+            I'm Ready to Recover!
+        </button>
     </div>
+</div>
 
-    <div id="signup-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal('signup-modal')">&times;</span>
-            <h2>Sign Up</h2>
-            <form>
-                <input type="text" placeholder="Full Name" required>
-                <input type="email" placeholder="Email Address" required>
-                <input type="password" placeholder="Create Password" required>
-                <button type="submit" class="btn-solid full-width">Create Account</button>
-            </form>
-            <div class="form-footer">
-                <p>Already have an account? <a href="#" onclick="switchModal('signup-modal', 'login-modal')">Log In</a></p>
+        <div
+            id="error-502"
+            class="page-section error-page"
+            style="display: none"
+        >
+            <div class="error-code">
+                <i class="fas fa-exclamation-triangle"></i>
+                <h1>502</h1>
             </div>
+            <h2 class="error-title">Bad Gateway</h2>
+            <p class="error-message">
+                The backend service failed to provide a valid HTTP response to
+                the reverse proxy.
+            </p>
+            <p class="error-advice">
+                We're on the prowl to fix this immediately. Please try
+                refreshing your page.
+            </p>
+            <button
+                class="btn-solid"
+                onclick="window.location.reload();"
+                style="margin-top: 30px; background: var(--purple-accent)"
+            >
+                <i class="fas fa-sync-alt"></i> Refresh Now
+            </button>
         </div>
-    </div>
 
-    <div id="forgot-password-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal('forgot-password-modal')">&times;</span>
-            <h2>Reset Password</h2>
-            <p style="color: var(--text-muted); margin-bottom: 20px;">Enter your email address to receive a password reset link.</p>
-            <form>
-                <input type="email" placeholder="Email Address" required>
-                <button type="submit" class="btn-solid full-width" style="background: var(--purple-accent);">Send Reset Link</button>
-            </form>
-            <div class="form-footer">
-                <p>Remembered your password? <a href="#" onclick="switchModal('forgot-password-modal', 'login-modal')">Log In</a></p>
-            </div>
-        </div>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="script.js"></script>
-</body>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script.js"></script>
+    </body>
 </html>
